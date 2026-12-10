@@ -1,2 +1,1 @@
-# resilient-core
-Resilient Core — Interactive 3D stress-testing and adaptive infrastructure visualization platform.
+# Resilient Core\n\nInteractive 3D stress-testing and adaptive infrastructure visualization platform.\n\n**Tech:** Three.js · Dynamic stress simulation · Bloom\n\nVadym Rogynskyi · 2026
